@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DropX</title>
+</head>
+
+<body style="background:black;color:white;text-align:center;">
+
+<h1>👾 DROPX</h1>
+
+<button onclick="openCase()">Открыть кейс</button>
+
+<p id="result"></p>
+
+<script>
+function openCase(){
+    let items = ["Обычный","Редкий","Эпик","Легендарка","НОЖ 🔪"];
+    let drop = items[Math.floor(Math.random()*items.length)];
+    document.getElementById("result").innerText = "Выпало: " + drop;
+}
+</script>
+
+</body>
+</html>
